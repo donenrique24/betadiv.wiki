@@ -26,7 +26,7 @@ install.packages("https://sourceforge.net/projects/divindices.mrnfforesttools.p/
 
 The first line will install the J4R package. The betadiv package actually relies on this package. 
 
-## Estimating beta diversity
+# Estimating beta diversity
 
 To estimate the beta diversity of a population, a sample of sites (or plots) is first required. For the sake of the example, let us consider two populations: parking lots and forests in the Grand Nancy urban area, France. These were sampled in 2015. The species observations in these sample plots are available in a dataset that is provided in the package:
 
