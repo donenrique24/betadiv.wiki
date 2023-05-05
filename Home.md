@@ -17,22 +17,14 @@ To properly work, the betadiv package requires Java (version 8 or later). Please
 
 ## How to install the betadiv package
 
-Please follow these steps to install the betadiv package:
-
-**1- Copy and paste this line of code in your R console:**
+To install the betadiv package, just copy and paste these two lines of code in your R console:
 
 ~~~R 
 install.packages("https://sourceforge.net/projects/repiceasource/files/latest", repos = NULL,  type="source")
-~~~
-
-This will install the J4R package. The betadiv package actually relies on this package. 
-
-**2- Then copy and past this other line of code in your R console:**
-
-~~~R 
 install.packages("https://sourceforge.net/projects/divindices.mrnfforesttools.p/files/latest", repos = NULL,  type="source")
 ~~~
 
+The first line will install the J4R package. The betadiv package actually relies on this package. 
 
 ## Estimating beta diversity
 
