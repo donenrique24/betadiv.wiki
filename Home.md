@@ -13,7 +13,7 @@ Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020.  [The betadiv package.
 
 ## Requirements
 
-To properly work, the betadiv package requires Java (version 8 or later). Please make sure that Java is installed on your computer. For more information, please visit the [J4R requirement page](https://sourceforge.net/p/repiceasource/wiki/J4R/#requirements).
+To properly work, the betadiv package requires Java (version 8 or later). Please make sure that Java is installed on your computer. For more information, please visit the [J4R requirement page](https://github.com/CWFC-CCFB/J4R/wiki#requirements).
 
 ## How to install the betadiv package
 
