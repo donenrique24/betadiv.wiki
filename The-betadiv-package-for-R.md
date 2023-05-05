@@ -1,21 +1,21 @@
-# The betadiv package for R
 
-## Introduction
+
+# Introduction
 
 The betadiv package implements the adapted dissimilarity indices developed by [Fortin et al. (2020)](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13080). These indices were adapted from the multiple-site versions of the indices of Simpson, Sorensen and nestedness proposed by [Baselga (2010)](https://doi.org/10.1111/j.1466-8238.2009.00490.x). The adapted indices are population size-independent, so that the dissimilarities of two populations of unequal size can be compared. 
 
 Moreover, because the populations are too large to be entirely measured, the beta diversity is usually assessed using a sample in the vast majority of the cases. The betadiv package implements estimators of the dissimilarity indices that account for the reality of the sampling.   
 
-## References
+# References
 [Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020. Improved Beta-diversity estimators based on multiple-site dissimilarity: Distinguishing the sample from the population. Global Ecology and Biogeography 29: 1073-1084. doi: 10.1111/geb.13080](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13080)
 
 Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020.  [The betadiv package. Version 1.0.2](https://github.com/CWFC-CCFB/betadiv/files/11402451/betadiv_1.0.2.pdf)
 
-## Requirements
+# Requirements
 
 To properly work, the betadiv package requires Java (version 8 or later). Please make sure that Java is installed on your computer. For more information, please visit the [J4R requirement page](https://github.com/CWFC-CCFB/J4R/wiki#requirements).
 
-## How to install the betadiv package
+# How to install the betadiv package
 
 To install the betadiv package, just copy and paste these two lines of code in your R console:
 
