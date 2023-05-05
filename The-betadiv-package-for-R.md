@@ -66,5 +66,6 @@ View(indices)
 
 Date | Version released | Features and bugs fixed | Comments
 ---------- | ---------- | ---------- | ------ 
+2023-05-04      | [1.1.0](https://sourceforge.net/projects/divindices.mrnfforesttools.p/files/betadiv_1.1.0.tar.gz) | | Upgrading to J4R 1.2.1
 2020-08-27      | [1.0.2](https://sourceforge.net/projects/divindices.mrnfforesttools.p/files/betadiv_1.0.2.tar.gz)       |  | Improving the documentation and upgrading to J4R 1.0.9 
 2020-05-25      | [1.0.0](https://sourceforge.net/projects/divindices.mrnfforesttools.p/files/betadiv_1.0.0.tar.gz)       |  | First stable version 
