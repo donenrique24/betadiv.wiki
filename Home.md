@@ -9,7 +9,7 @@ Moreover, because the populations are too large to be entirely measured, the bet
 ## References
 [Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020. Improved Beta-diversity estimators based on multiple-site dissimilarity: Distinguishing the sample from the population. Global Ecology and Biogeography 29: 1073-1084. doi: 10.1111/geb.13080](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13080)
 
-Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020.  [The betadiv package. Version 1.0.2](https://sourceforge.net/p/mrnfforesttools/divindices/wiki/Home/attachment/betadiv_1.0.2.pdf). 
+Fortin, M., A. Kondratyeva and R. Van Couwenberghe. 2020.  [The betadiv package. Version 1.0.2](https://github.com/CWFC-CCFB/betadiv/files/11402451/betadiv_1.0.2.pdf)
 
 ## Requirements
 
@@ -31,14 +31,12 @@ The first line will install the J4R package. The betadiv package actually relies
 To estimate the beta diversity of a population, a sample of sites (or plots) is first required. For the sake of the example, let us consider two populations: parking lots and forests in the Grand Nancy urban area, France. These were sampled in 2015. The species observations in these sample plots are available in a dataset that is provided in the package:
 
 ~~~R
-> library(betadiv)
-> dataReleves <- betadiv::subsetUrbanEnvironmentNancy
-> View(dataReleves)
-> 
+library(betadiv)
+dataReleves <- betadiv::subsetUrbanEnvironmentNancy
+View(dataReleves)
 ~~~
 
-
-[[img src=View_dataReleves.png]]
+![View_dataReleves](https://user-images.githubusercontent.com/50317186/236355143-077fa63a-486f-4043-95f0-c70b001c2c26.png)
 
 The fields "stratum", "CODE_POINT" and "Espece" actually refers to the population (either forest or parking), the id of the sample plot and the species that were observed in the plots, respectively. 
 
@@ -52,21 +50,17 @@ The estimation of the dissimilarity indices is called through the getDissimilari
 In this example, we know that the parking lots covered an area of 501 ha in the Grand Nancy and each individual plot has an area of PI x 5^2 = 78.53982 m2. Dividing the total area by the plot area yields a population size of 63 789.3 plots. The function can be called as follows
 
 ~~~R
-> dataParking <- dataReleves[which(dataReleves$Stratum == "parking"),]
-> indices <- getDissimilarityEstimates(dataParking, "CODE_POINT", "Espece", 63789.3)
-Estimating dissimilarity from a sample of 11 plots...
->
+dataParking <- dataReleves[which(dataReleves$Stratum == "parking"),]
+indices <- getDissimilarityEstimates(dataParking, "CODE_POINT", "Espece", 63789.3)
 ~~~
 
 Object indices belongs to the data.frame class and it contains the estimated indices of Simpson, Sorensen and nestedness. In addition to this, it also provides the variance and the standard error of the estimates. Finally, an estimate of the average number of species per plot (alpha diversity) and the total number of species in the population (gamma diversity) is also made available through this data.frame object.
 
 ~~~R
-> View(indices)
-> 
+View(indices)
 ~~~
 
-[[img src=ViewIndices.png]]
-
+![ViewIndices](https://user-images.githubusercontent.com/50317186/236355140-c0dee24a-7778-43b2-8532-bf5ca6eb252d.png)
 
 # Version history
 
